@@ -1,0 +1,33 @@
+2026-03-13 20:36:38 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 20:36:38 INFO Request: MARKET BUY BTCUSDT qty=0.01
+2026-03-13 20:36:39 ERROR BinanceAPIException on MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 20:36:39 ERROR Binance API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 20:39:47 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 20:39:47 INFO Request: MARKET BUY BTCUSDT qty=0.01
+2026-03-13 20:39:48 ERROR BinanceAPIException on MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 20:39:48 ERROR Binance API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 21:15:26 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:15:26 INFO Request: MARKET BUY BTCUSDT qty=0.01
+2026-03-13 21:15:27 ERROR BinanceAPIException on MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 21:15:27 ERROR Binance API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 21:15:40 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:15:40 INFO Request: MARKET BUY BTCUSDT qty=0.01
+2026-03-13 21:15:41 ERROR BinanceAPIException on MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 21:15:41 ERROR Binance API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-13 21:24:46 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:24:46 INFO Request: MARKET BUY BTCUSDT qty=0.01
+2026-03-13 21:24:47 INFO Response: orderId=12790766834 status=NEW
+2026-03-13 21:27:59 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:27:59 INFO Request: LIMIT SELL BTCUSDT qty=0.01 price=65000.0
+2026-03-13 21:28:01 ERROR BinanceAPIException on LIMIT order: APIError(code=-4024): Limit price can't be lower than 68145.12.
+2026-03-13 21:28:01 ERROR Binance API error: APIError(code=-4024): Limit price can't be lower than 68145.12.
+2026-03-13 21:28:17 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:28:17 INFO Request: LIMIT SELL BTCUSDT qty=0.01 price=75000.0
+2026-03-13 21:28:18 INFO Response: orderId=12790820249 status=NEW
+2026-03-13 21:39:43 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:39:43 INFO Request: STOP_LIMIT SELL BTCUSDT qty=0.01 price=74500.0 stopPrice=75000.0
+2026-03-13 21:39:44 ERROR BinanceAPIException on STOP_LIMIT order: APIError(code=-2021): Order would immediately trigger.
+2026-03-13 21:39:44 ERROR Binance API error: APIError(code=-2021): Order would immediately trigger.
+2026-03-13 21:44:32 INFO BinanceClient initialized (Futures Testnet)
+2026-03-13 21:44:32 INFO Request: MARKET BUY BTCUSDT qty=0.01
+2026-03-13 21:44:33 INFO Response: orderId=12791075652 status=NEW

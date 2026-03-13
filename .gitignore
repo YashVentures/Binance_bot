@@ -1,0 +1,24 @@
+# Environment variables - NEVER commit this
+.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Logs (keep bot.log for submission, ignore others)
+*.log
+!bot.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
